@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Satya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="overlay"></div>
+    <h1 class="typing"></h1>
+</section>
+
+<!-- MEMORY BACKGROUNDS -->
+<section class="memory couple1"></section>
+<section class="memory couple2"></section>
+<section class="memory couple3"></section>
+
+<section class="memory solo1"></section>
+<section class="memory solo2"></section>
+<section class="memory solo3"></section>
+<section class="memory solo4"></section>
+<section class="memory solo5"></section>
+<section class="memory solo6"></section>
+<section class="memory solo7"></section>
+
+<!-- ENVELOPE SECTION -->
+<section class="surprise-section">
+    <div class="envelope-container" onclick="openEnvelope()">
+        <div class="envelope">
+            <div class="flap"></div>
+            <div class="letter-text">Tap to Open 💌</div>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+    <div class="video-box">
+        <span class="close" onclick="closeVideo()">×</span>
+        <video id="birthdayVideo" controls>
+            <source src="assets/surprise-video.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+<!-- LOVE LETTER POPUP -->
+<div class="love-letter" id="loveLetter">
+    <h2>I Love You ❤️</h2>
+    <p>
+        Happy Birthday Satya kanna.<br><br>
+        I am deeply thankful to fate for making us meet.
+        You are my calm, my smile, my forever.
+    </p>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

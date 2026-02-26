@@ -1,0 +1,167 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins', sans-serif;
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+/* SECTION STRUCTURE */
+section{
+width:100%;
+height:100vh;
+position:relative;
+}
+
+/* HERO */
+.hero{
+background:url('assets/couple1.jpg') center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.typing{
+font-family:'Playfair Display', serif;
+font-size:2.3rem;
+z-index:2;
+text-align:center;
+}
+
+/* MEMORY BACKGROUNDS */
+.memory{
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.couple1{ background-image:url('assets/couple1.jpg'); }
+.couple2{ background-image:url('assets/couple2.jpg'); }
+.couple3{ background-image:url('assets/couple3.jpg'); }
+
+.solo1{ background-image:url('assets/solo1.jpg'); }
+.solo2{ background-image:url('assets/solo2.jpg'); }
+.solo3{ background-image:url('assets/solo3.jpg'); }
+.solo4{ background-image:url('assets/solo4.jpg'); }
+.solo5{ background-image:url('assets/solo5.jpg'); }
+.solo6{ background-image:url('assets/solo6.jpg'); }
+.solo7{ background-image:url('assets/solo7.jpg'); }
+
+/* ENVELOPE SECTION */
+.surprise-section{
+display:flex;
+justify-content:center;
+align-items:center;
+background:#111;
+}
+
+.envelope-container{
+cursor:pointer;
+perspective:1000px;
+}
+
+.envelope{
+width:250px;
+height:150px;
+background:#f5e6d3;
+position:relative;
+border-radius:5px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+display:flex;
+justify-content:center;
+align-items:center;
+transition:transform 1s;
+}
+
+.flap{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#e8c9a8;
+clip-path:polygon(0 0, 50% 60%, 100% 0);
+transform-origin:top;
+transition:transform 1s ease;
+}
+
+.envelope.open .flap{
+transform:rotateX(180deg);
+}
+
+.letter-text{
+z-index:2;
+font-weight:600;
+color:#333;
+}
+
+/* VIDEO MODAL */
+.video-modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.video-box{
+width:90%;
+max-width:600px;
+position:relative;
+}
+
+video{
+width:100%;
+border-radius:10px;
+}
+
+.close{
+position:absolute;
+top:-40px;
+right:0;
+font-size:30px;
+cursor:pointer;
+}
+
+/* LOVE LETTER */
+.love-letter{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+color:black;
+padding:40px;
+border-radius:15px;
+width:90%;
+max-width:400px;
+text-align:center;
+z-index:1000;
+}
+
+/* CONFETTI */
+canvas{
+position:fixed;
+top:0;
+left:0;
+pointer-events:none;
+z-index:1001;
+}
